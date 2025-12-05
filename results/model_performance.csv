@@ -1,0 +1,5 @@
+Task,Best Model,Primary Metric
+Regression,LightGBM (Test),RMSE: 0.4816%
+Classification,SVM (RBF),F1: 0.7248
+Crash Detection,SMOTE + LogReg,Recall: 1.0000
+Clustering,Hierarchical,Silhouette: 0.2271

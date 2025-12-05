@@ -1,0 +1,32 @@
+{
+  "method": "correlation_pruning + lasso + gradient_boosting + ensemble",
+  "n_features": 25,
+  "features": [
+    "DXY_Close",
+    "TNX_Close",
+    "VIX_Close",
+    "VOO_Volume",
+    "intraday_range_pct",
+    "macd_signal",
+    "obv",
+    "price_sma_ratio_20",
+    "price_sma_ratio_5",
+    "price_sma_ratio_50",
+    "return",
+    "return_lag_1",
+    "return_lag_10",
+    "return_lag_2",
+    "return_lag_5",
+    "roc_10",
+    "roc_20",
+    "roc_5",
+    "rsi",
+    "sma_50",
+    "volatility_10d",
+    "volatility_30d",
+    "volatility_5d",
+    "volume_ma_20",
+    "volume_ratio"
+  ],
+  "essential_features": []
+}

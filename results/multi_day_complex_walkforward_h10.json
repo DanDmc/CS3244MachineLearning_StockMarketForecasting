@@ -1,0 +1,72 @@
+{
+  "stage": "multi_day_complex_walkforward",
+  "target_horizon": 10,
+  "features_path": "data\\processed\\features.csv",
+  "train_end": "2015-12-31",
+  "val_end": "2016-12-31",
+  "test_end": null,
+  "lookback": 60,
+  "epochs": 10,
+  "batch_size": 32,
+  "units": 64,
+  "window_type": "fixed",
+  "window_size": 252,
+  "models_run": [
+    "LSTM",
+    "GRU",
+    "Transformer"
+  ],
+  "regression": [
+    {
+      "model": "LSTM_WalkForward",
+      "metrics": {
+        "validation": {
+          "mse": 0.0004995130774065934,
+          "mae": 0.01720536016217306,
+          "r2": 0.15450486071064695,
+          "directional_accuracy": 0.5555555555555556
+        },
+        "test": {
+          "mse": 0.00015175155090104832,
+          "mae": 0.009657075097523922,
+          "r2": -0.3691545917303205,
+          "directional_accuracy": 0.7546296296296297
+        }
+      }
+    },
+    {
+      "model": "GRU_WalkForward",
+      "metrics": {
+        "validation": {
+          "mse": 0.000771956568003788,
+          "mae": 0.022580706490942654,
+          "r2": -0.30664352048269006,
+          "directional_accuracy": 0.626984126984127
+        },
+        "test": {
+          "mse": 0.00019188441119472648,
+          "mae": 0.011072282737701057,
+          "r2": -0.7312470357554268,
+          "directional_accuracy": 0.3888888888888889
+        }
+      }
+    },
+    {
+      "model": "Transformer_WalkForward",
+      "metrics": {
+        "validation": {
+          "mse": 0.010202654941966103,
+          "mae": 0.07827693802987273,
+          "r2": -16.26940805246868,
+          "directional_accuracy": 0.6626984126984127
+        },
+        "test": {
+          "mse": 0.008116491037173048,
+          "mae": 0.06877861228044513,
+          "r2": -72.22976869956129,
+          "directional_accuracy": 0.7546296296296297
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "stage": "multi_day_complex",
+  "target_horizon": 5,
+  "features_path": "data\\processed\\features.csv",
+  "train_end": "2015-12-31",
+  "val_end": "2016-12-31",
+  "test_end": null,
+  "lookback": 60,
+  "epochs": 25,
+  "batch_size": 32,
+  "units": 64,
+  "models_run": [
+    "LSTM",
+    "GRU",
+    "Transformer"
+  ],
+  "classification": [
+    {
+      "model": "LSTM",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.5729166666666666,
+          "f1": 0.5591397849462365,
+          "roc_auc": 0.6217391304347827,
+          "pr_auc": 0.7617917083814062,
+          "confusion_matrix": [
+            [
+              58,
+              19
+            ],
+            [
+              63,
+              52
+            ]
+          ]
+        },
+        "test": {
+          "accuracy": 0.3269230769230769,
+          "f1": 0.0,
+          "roc_auc": 0.5710550887021476,
+          "pr_auc": 0.7650833675302271,
+          "confusion_matrix": [
+            [
+              51,
+              0
+            ],
+            [
+              105,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "model": "GRU",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.7395833333333334,
+          "f1": 0.7807017543859649,
+          "roc_auc": 0.8298136645962733,
+          "pr_auc": 0.8808910137626617,
+          "confusion_matrix": [
+            [
+              53,
+              24
+            ],
+            [
+              26,
+              89
+            ]
+          ]
+        },
+        "test": {
+          "accuracy": 0.7051282051282052,
+          "f1": 0.7444444444444445,
+          "roc_auc": 0.8295051353874884,
+          "pr_auc": 0.8961970920934618,
+          "confusion_matrix": [
+            [
+              43,
+              8
+            ],
+            [
+              38,
+              67
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "model": "Transformer",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.6145833333333334,
+          "f1": 0.7238805970149254,
+          "roc_auc": 0.6762281197063805,
+          "pr_auc": 0.7698053045189477,
+          "confusion_matrix": [
+            [
+              21,
+              56
+            ],
+            [
+              18,
+              97
+            ]
+          ]
+        },
+        "test": {
+          "accuracy": 0.33974358974358976,
+          "f1": 0.05504587155963303,
+          "roc_auc": 0.5859943977591036,
+          "pr_auc": 0.7663022539464652,
+          "confusion_matrix": [
+            [
+              50,
+              1
+            ],
+            [
+              102,
+              3
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "regression": [
+    {
+      "model": "LSTM",
+      "metrics": {
+        "validation": {
+          "mse": 0.00017596441150680058,
+          "mae": 0.010079894511193467,
+          "r2": 0.004255023788491408,
+          "directional_accuracy": 0.5677083333333334
+        },
+        "test": {
+          "mse": 5.545295144277978e-05,
+          "mae": 0.0057463422642055105,
+          "r2": -0.057793423479638006,
+          "directional_accuracy": 0.6730769230769231
+        }
+      }
+    },
+    {
+      "model": "GRU",
+      "metrics": {
+        "validation": {
+          "mse": 0.0001772015130475354,
+          "mae": 0.010090325622712223,
+          "r2": -0.002745469286794977,
+          "directional_accuracy": 0.6145833333333334
+        },
+        "test": {
+          "mse": 5.9311324424451464e-05,
+          "mae": 0.005986651126239772,
+          "r2": -0.13139386239505368,
+          "directional_accuracy": 0.6730769230769231
+        }
+      }
+    },
+    {
+      "model": "Transformer",
+      "metrics": {
+        "validation": {
+          "mse": 0.0002699270122019443,
+          "mae": 0.013451025793521703,
+          "r2": -0.5274592404355638,
+          "directional_accuracy": 0.5989583333333334
+        },
+        "test": {
+          "mse": 8.0697861263153e-05,
+          "mae": 0.007358222846052826,
+          "r2": -0.5393529958656502,
+          "directional_accuracy": 0.6730769230769231
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "stage": "regime_clustering",
+  "features_path": "data/processed/features.csv",
+  "train_end": "2015-12-31",
+  "val_end": "2016-12-31",
+  "test_end": null,
+  "n_states": 2,
+  "output_csv": "data/processed/features_with_regimes.csv",
+  "figure_path": "results/figures/regime_price_n2.png",
+  "state_distribution": {
+    "state_0": 0.7895037079292642,
+    "state_1": 0.2104962920707359
+  }
+}

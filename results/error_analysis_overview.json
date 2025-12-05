@@ -1,0 +1,1423 @@
+{
+  "stages": [
+    {
+      "stage_file": "results\\multi_day_complex_h10.json",
+      "stage": "multi_day_complex",
+      "target_horizon": 10,
+      "classification": [
+        {
+          "horizon": 10,
+          "stage_type": "complex",
+          "model": "PrevDayDirection",
+          "accuracy": 0.5509259259259259,
+          "f1": 0.6666666666666666,
+          "roc_auc": 0.5050931820812594,
+          "pr_auc": 0.7565237304021813,
+          "comment": ""
+        },
+        {
+          "horizon": 10,
+          "stage_type": "complex",
+          "model": "LSTM",
+          "accuracy": 0.6153846153846154,
+          "f1": 0.6590909090909091,
+          "roc_auc": 0.8358608385370204,
+          "pr_auc": 0.9450876835286453,
+          "comment": ""
+        },
+        {
+          "horizon": 10,
+          "stage_type": "complex",
+          "model": "GRU",
+          "accuracy": 0.8461538461538461,
+          "f1": 0.8938053097345132,
+          "roc_auc": 0.9168153434433541,
+          "pr_auc": 0.9735329501472153,
+          "comment": "Top accuracy (classification), Top F1 (classification)"
+        },
+        {
+          "horizon": 10,
+          "stage_type": "complex",
+          "model": "Transformer",
+          "accuracy": 0.24358974358974358,
+          "f1": 0.0,
+          "roc_auc": 0.6462979482604817,
+          "pr_auc": 0.833601334464345,
+          "comment": ""
+        }
+      ],
+      "classification_best": {
+        "horizon": 10,
+        "stage_type": "complex",
+        "model": "GRU",
+        "accuracy": 0.8461538461538461,
+        "f1": 0.8938053097345132,
+        "roc_auc": 0.9168153434433541,
+        "pr_auc": 0.9735329501472153,
+        "comment": "Top accuracy (classification), Top F1 (classification)"
+      },
+      "classification_worst": {
+        "horizon": 10,
+        "stage_type": "complex",
+        "model": "LSTM",
+        "accuracy": 0.6153846153846154,
+        "f1": 0.6590909090909091,
+        "roc_auc": 0.8358608385370204,
+        "pr_auc": 0.9450876835286453,
+        "comment": ""
+      },
+      "regression": [
+        {
+          "horizon": 10,
+          "stage_type": "complex",
+          "model": "LSTM",
+          "mse": 0.00012687931898614538,
+          "mae": 0.009291658747944924,
+          "r2": -0.2581888362196707,
+          "directional_accuracy": 0.7307692307692307
+        },
+        {
+          "horizon": 10,
+          "stage_type": "complex",
+          "model": "GRU",
+          "mse": 0.00027731602507052855,
+          "mae": 0.014916501428876931,
+          "r2": -1.7499826578250568,
+          "directional_accuracy": 0.2692307692307692
+        },
+        {
+          "horizon": 10,
+          "stage_type": "complex",
+          "model": "Transformer",
+          "mse": 0.00017693774276064734,
+          "mae": 0.010841865174778769,
+          "r2": -0.754589277639987,
+          "directional_accuracy": 0.5641025641025641
+        }
+      ],
+      "regression_best": {
+        "horizon": 10,
+        "stage_type": "complex",
+        "model": "LSTM",
+        "mse": 0.00012687931898614538,
+        "mae": 0.009291658747944924,
+        "r2": -0.2581888362196707,
+        "directional_accuracy": 0.7307692307692307
+      },
+      "regression_worst": {
+        "horizon": 10,
+        "stage_type": "complex",
+        "model": "GRU",
+        "mse": 0.00027731602507052855,
+        "mae": 0.014916501428876931,
+        "r2": -1.7499826578250568,
+        "directional_accuracy": 0.2692307692307692
+      }
+    },
+    {
+      "stage_file": "results\\multi_day_complex_h5.json",
+      "stage": "multi_day_complex",
+      "target_horizon": 5,
+      "classification": [
+        {
+          "horizon": 5,
+          "stage_type": "complex",
+          "model": "LSTM",
+          "accuracy": 0.3269230769230769,
+          "f1": 0.0,
+          "roc_auc": 0.5710550887021476,
+          "pr_auc": 0.7650833675302271,
+          "comment": ""
+        },
+        {
+          "horizon": 5,
+          "stage_type": "complex",
+          "model": "GRU",
+          "accuracy": 0.7051282051282052,
+          "f1": 0.7444444444444445,
+          "roc_auc": 0.8295051353874884,
+          "pr_auc": 0.8961970920934618,
+          "comment": "Top accuracy (classification), Top F1 (classification)"
+        },
+        {
+          "horizon": 5,
+          "stage_type": "complex",
+          "model": "Transformer",
+          "accuracy": 0.33974358974358976,
+          "f1": 0.05504587155963303,
+          "roc_auc": 0.5859943977591036,
+          "pr_auc": 0.7663022539464652,
+          "comment": ""
+        }
+      ],
+      "classification_best": {
+        "horizon": 5,
+        "stage_type": "complex",
+        "model": "GRU",
+        "accuracy": 0.7051282051282052,
+        "f1": 0.7444444444444445,
+        "roc_auc": 0.8295051353874884,
+        "pr_auc": 0.8961970920934618,
+        "comment": "Top accuracy (classification), Top F1 (classification)"
+      },
+      "classification_worst": {
+        "horizon": 5,
+        "stage_type": "complex",
+        "model": "Transformer",
+        "accuracy": 0.33974358974358976,
+        "f1": 0.05504587155963303,
+        "roc_auc": 0.5859943977591036,
+        "pr_auc": 0.7663022539464652,
+        "comment": ""
+      },
+      "regression": [
+        {
+          "horizon": 5,
+          "stage_type": "complex",
+          "model": "LSTM",
+          "mse": 5.545295144277978e-05,
+          "mae": 0.0057463422642055105,
+          "r2": -0.057793423479638006,
+          "directional_accuracy": 0.6730769230769231
+        },
+        {
+          "horizon": 5,
+          "stage_type": "complex",
+          "model": "GRU",
+          "mse": 5.9311324424451464e-05,
+          "mae": 0.005986651126239772,
+          "r2": -0.13139386239505368,
+          "directional_accuracy": 0.6730769230769231
+        },
+        {
+          "horizon": 5,
+          "stage_type": "complex",
+          "model": "Transformer",
+          "mse": 8.0697861263153e-05,
+          "mae": 0.007358222846052826,
+          "r2": -0.5393529958656502,
+          "directional_accuracy": 0.6730769230769231
+        }
+      ],
+      "regression_best": {
+        "horizon": 5,
+        "stage_type": "complex",
+        "model": "LSTM",
+        "mse": 5.545295144277978e-05,
+        "mae": 0.0057463422642055105,
+        "r2": -0.057793423479638006,
+        "directional_accuracy": 0.6730769230769231
+      },
+      "regression_worst": {
+        "horizon": 5,
+        "stage_type": "complex",
+        "model": "Transformer",
+        "mse": 8.0697861263153e-05,
+        "mae": 0.007358222846052826,
+        "r2": -0.5393529958656502,
+        "directional_accuracy": 0.6730769230769231
+      }
+    },
+    {
+      "stage_file": "results\\multi_day_complex_walkforward_h10.json",
+      "stage": "multi_day_complex_walkforward",
+      "target_horizon": 10,
+      "regression": [
+        {
+          "horizon": 10,
+          "stage_type": "complex",
+          "model": "LSTM_WalkForward",
+          "mse": 0.00015175155090104832,
+          "mae": 0.009657075097523922,
+          "r2": -0.3691545917303205,
+          "directional_accuracy": 0.7546296296296297
+        },
+        {
+          "horizon": 10,
+          "stage_type": "complex",
+          "model": "GRU_WalkForward",
+          "mse": 0.00019188441119472648,
+          "mae": 0.011072282737701057,
+          "r2": -0.7312470357554268,
+          "directional_accuracy": 0.3888888888888889
+        },
+        {
+          "horizon": 10,
+          "stage_type": "complex",
+          "model": "Transformer_WalkForward",
+          "mse": 0.008116491037173048,
+          "mae": 0.06877861228044513,
+          "r2": -72.22976869956129,
+          "directional_accuracy": 0.7546296296296297
+        }
+      ],
+      "regression_best": {
+        "horizon": 10,
+        "stage_type": "complex",
+        "model": "LSTM_WalkForward",
+        "mse": 0.00015175155090104832,
+        "mae": 0.009657075097523922,
+        "r2": -0.3691545917303205,
+        "directional_accuracy": 0.7546296296296297
+      },
+      "regression_worst": {
+        "horizon": 10,
+        "stage_type": "complex",
+        "model": "Transformer_WalkForward",
+        "mse": 0.008116491037173048,
+        "mae": 0.06877861228044513,
+        "r2": -72.22976869956129,
+        "directional_accuracy": 0.7546296296296297
+      }
+    },
+    {
+      "stage_file": "results\\multi_day_complex_walkforward_h5.json",
+      "stage": "multi_day_complex_walkforward",
+      "target_horizon": 5,
+      "regression": [
+        {
+          "horizon": 5,
+          "stage_type": "complex",
+          "model": "LSTM_WalkForward",
+          "mse": 0.00014683491163010998,
+          "mae": 0.010145206377661106,
+          "r2": -1.455173135399915,
+          "directional_accuracy": 0.37037037037037035
+        },
+        {
+          "horizon": 5,
+          "stage_type": "complex",
+          "model": "GRU_WalkForward",
+          "mse": 0.0014423679877465317,
+          "mae": 0.02638971805142209,
+          "r2": -23.11731035597904,
+          "directional_accuracy": 0.4305555555555556
+        },
+        {
+          "horizon": 5,
+          "stage_type": "complex",
+          "model": "Transformer_WalkForward",
+          "mse": 0.020083709303086873,
+          "mae": 0.09068218054177155,
+          "r2": -334.81239633483005,
+          "directional_accuracy": 0.47685185185185186
+        }
+      ],
+      "regression_best": {
+        "horizon": 5,
+        "stage_type": "complex",
+        "model": "LSTM_WalkForward",
+        "mse": 0.00014683491163010998,
+        "mae": 0.010145206377661106,
+        "r2": -1.455173135399915,
+        "directional_accuracy": 0.37037037037037035
+      },
+      "regression_worst": {
+        "horizon": 5,
+        "stage_type": "complex",
+        "model": "Transformer_WalkForward",
+        "mse": 0.020083709303086873,
+        "mae": 0.09068218054177155,
+        "r2": -334.81239633483005,
+        "directional_accuracy": 0.47685185185185186
+      }
+    },
+    {
+      "stage_file": "results\\multi_day_prevday_h10.json",
+      "stage": "multi_day_prevday",
+      "target_horizon": 10,
+      "classification": [
+        {
+          "horizon": 10,
+          "stage_type": "baseline",
+          "model": "PrevDayDirection",
+          "accuracy": 0.5509259259259259,
+          "f1": 0.6666666666666666,
+          "roc_auc": 0.5050931820812594,
+          "pr_auc": 0.7565237304021813,
+          "comment": "Top accuracy (classification), Top F1 (classification)"
+        }
+      ],
+      "classification_best": {
+        "horizon": 10,
+        "stage_type": "baseline",
+        "model": "PrevDayDirection",
+        "accuracy": 0.5509259259259259,
+        "f1": 0.6666666666666666,
+        "roc_auc": 0.5050931820812594,
+        "pr_auc": 0.7565237304021813,
+        "comment": "Top accuracy (classification), Top F1 (classification)"
+      },
+      "classification_worst": {
+        "horizon": 10,
+        "stage_type": "baseline",
+        "model": "PrevDayDirection",
+        "accuracy": 0.5509259259259259,
+        "f1": 0.6666666666666666,
+        "roc_auc": 0.5050931820812594,
+        "pr_auc": 0.7565237304021813,
+        "comment": "Top accuracy (classification), Top F1 (classification)"
+      }
+    },
+    {
+      "stage_file": "results\\multi_day_prevday_h5.json",
+      "stage": "multi_day_prevday",
+      "target_horizon": 5,
+      "classification": [
+        {
+          "horizon": 5,
+          "stage_type": "baseline",
+          "model": "PrevDayDirection",
+          "accuracy": 0.5787037037037037,
+          "f1": 0.6714801444043321,
+          "roc_auc": 0.5508865070620055,
+          "pr_auc": 0.7127512894606015,
+          "comment": "Top accuracy (classification), Top F1 (classification)"
+        }
+      ],
+      "classification_best": {
+        "horizon": 5,
+        "stage_type": "baseline",
+        "model": "PrevDayDirection",
+        "accuracy": 0.5787037037037037,
+        "f1": 0.6714801444043321,
+        "roc_auc": 0.5508865070620055,
+        "pr_auc": 0.7127512894606015,
+        "comment": "Top accuracy (classification), Top F1 (classification)"
+      },
+      "classification_worst": {
+        "horizon": 5,
+        "stage_type": "baseline",
+        "model": "PrevDayDirection",
+        "accuracy": 0.5787037037037037,
+        "f1": 0.6714801444043321,
+        "roc_auc": 0.5508865070620055,
+        "pr_auc": 0.7127512894606015,
+        "comment": "Top accuracy (classification), Top F1 (classification)"
+      }
+    },
+    {
+      "stage_file": "results\\multi_day_simple_h10.json",
+      "stage": "multi_day_simple",
+      "target_horizon": 10,
+      "classification": [
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "PrevDayDirection",
+          "accuracy": 0.5509259259259259,
+          "f1": 0.6666666666666666,
+          "roc_auc": 0.5050931820812594,
+          "pr_auc": 0.7565237304021813,
+          "comment": ""
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "LogisticRegression",
+          "accuracy": 0.8425925925925926,
+          "f1": 0.8924050632911392,
+          "roc_auc": 0.9108693135779604,
+          "pr_auc": 0.969871417296004,
+          "comment": "Top accuracy (classification), Top F1 (classification)"
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "LinearSVM",
+          "accuracy": 0.7962962962962963,
+          "f1": 0.8503401360544217,
+          "roc_auc": 0.9220974649843732,
+          "pr_auc": 0.9744882551926992,
+          "comment": ""
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "LinearSVMBalanced",
+          "accuracy": 0.7731481481481481,
+          "f1": 0.8292682926829268,
+          "roc_auc": 0.9217502025697418,
+          "pr_auc": 0.9742235608470035,
+          "comment": ""
+        }
+      ],
+      "classification_best": {
+        "horizon": 10,
+        "stage_type": "simple",
+        "model": "LogisticRegression",
+        "accuracy": 0.8425925925925926,
+        "f1": 0.8924050632911392,
+        "roc_auc": 0.9108693135779604,
+        "pr_auc": 0.969871417296004,
+        "comment": "Top accuracy (classification), Top F1 (classification)"
+      },
+      "classification_worst": {
+        "horizon": 10,
+        "stage_type": "simple",
+        "model": "PrevDayDirection",
+        "accuracy": 0.5509259259259259,
+        "f1": 0.6666666666666666,
+        "roc_auc": 0.5050931820812594,
+        "pr_auc": 0.7565237304021813,
+        "comment": ""
+      },
+      "regression": [
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "Ridge",
+          "mse": 6.16733122383897e-05,
+          "mae": 0.006368700336044982,
+          "r2": 0.4435622032392308,
+          "directional_accuracy": 0.7638888888888888
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "Ridge_z",
+          "mse": 4.757896864640839,
+          "mae": 1.6288354262769533,
+          "r2": 0.37112728791456095,
+          "directional_accuracy": 0.8425925925925926
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "Lasso",
+          "mse": 4.21848421856255e-05,
+          "mae": 0.005042775988508069,
+          "r2": 0.6193938708571769,
+          "directional_accuracy": 0.8518518518518519
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "ElasticNet",
+          "mse": 3.59699859638733e-05,
+          "mae": 0.004597375207014614,
+          "r2": 0.675466437380759,
+          "directional_accuracy": 0.8657407407407407
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "GradientBoosting",
+          "mse": 0.00010812187325818833,
+          "mae": 0.008881236741295546,
+          "r2": 0.024487338950091364,
+          "directional_accuracy": 0.6064814814814815
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "HistoricalMean",
+          "mse": 0.00011359768956013167,
+          "mae": 0.008365024142239328,
+          "r2": -0.02491735568901743,
+          "directional_accuracy": 0.7546296296296297
+        }
+      ],
+      "regression_best": {
+        "horizon": 10,
+        "stage_type": "simple",
+        "model": "ElasticNet",
+        "mse": 3.59699859638733e-05,
+        "mae": 0.004597375207014614,
+        "r2": 0.675466437380759,
+        "directional_accuracy": 0.8657407407407407
+      },
+      "regression_worst": {
+        "horizon": 10,
+        "stage_type": "simple",
+        "model": "HistoricalMean",
+        "mse": 0.00011359768956013167,
+        "mae": 0.008365024142239328,
+        "r2": -0.02491735568901743,
+        "directional_accuracy": 0.7546296296296297
+      }
+    },
+    {
+      "stage_file": "results\\multi_day_simple_h5.json",
+      "stage": "multi_day_simple",
+      "target_horizon": 5,
+      "classification": [
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "LogisticRegression",
+          "accuracy": 0.7222222222222222,
+          "f1": 0.765625,
+          "roc_auc": 0.8455374136031254,
+          "pr_auc": 0.9233232389311878,
+          "comment": "Top accuracy (classification), Top F1 (classification)"
+        },
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "LinearSVM",
+          "accuracy": 0.5648148148148148,
+          "f1": 0.5480769230769231,
+          "roc_auc": 0.8391265150756285,
+          "pr_auc": 0.9169720404944335,
+          "comment": ""
+        },
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "LinearSVMBalanced",
+          "accuracy": 0.5462962962962963,
+          "f1": 0.5196078431372549,
+          "roc_auc": 0.8383251527596914,
+          "pr_auc": 0.9167604268749561,
+          "comment": ""
+        }
+      ],
+      "classification_best": {
+        "horizon": 5,
+        "stage_type": "simple",
+        "model": "LogisticRegression",
+        "accuracy": 0.7222222222222222,
+        "f1": 0.765625,
+        "roc_auc": 0.8455374136031254,
+        "pr_auc": 0.9233232389311878,
+        "comment": "Top accuracy (classification), Top F1 (classification)"
+      },
+      "classification_worst": {
+        "horizon": 5,
+        "stage_type": "simple",
+        "model": "LinearSVMBalanced",
+        "accuracy": 0.5462962962962963,
+        "f1": 0.5196078431372549,
+        "roc_auc": 0.8383251527596914,
+        "pr_auc": 0.9167604268749561,
+        "comment": ""
+      },
+      "regression": [
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "Ridge",
+          "mse": 3.95619281274264e-05,
+          "mae": 0.005139699126166041,
+          "r2": 0.33849939333390944,
+          "directional_accuracy": 0.6851851851851852
+        },
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "Ridge_z",
+          "mse": 2.85717364704002,
+          "mae": 1.309294875416842,
+          "r2": 0.20992083886305002,
+          "directional_accuracy": 0.7592592592592593
+        },
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "Lasso",
+          "mse": 4.054571115016898e-05,
+          "mae": 0.004994194016027163,
+          "r2": 0.3220499153338504,
+          "directional_accuracy": 0.7407407407407407
+        },
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "ElasticNet",
+          "mse": 2.7820984114510895e-05,
+          "mae": 0.0040584648284086415,
+          "r2": 0.5348154465444699,
+          "directional_accuracy": 0.7546296296296297
+        },
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "GradientBoosting",
+          "mse": 0.00014897181752046674,
+          "mae": 0.01113535533783707,
+          "r2": -1.490903561336344,
+          "directional_accuracy": 0.4537037037037037
+        },
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "HistoricalMean",
+          "mse": 6.0605706677358686e-05,
+          "mae": 0.006093383091033445,
+          "r2": -0.013365971581828395,
+          "directional_accuracy": 0.6898148148148148
+        }
+      ],
+      "regression_best": {
+        "horizon": 5,
+        "stage_type": "simple",
+        "model": "ElasticNet",
+        "mse": 2.7820984114510895e-05,
+        "mae": 0.0040584648284086415,
+        "r2": 0.5348154465444699,
+        "directional_accuracy": 0.7546296296296297
+      },
+      "regression_worst": {
+        "horizon": 5,
+        "stage_type": "simple",
+        "model": "GradientBoosting",
+        "mse": 0.00014897181752046674,
+        "mae": 0.01113535533783707,
+        "r2": -1.490903561336344,
+        "directional_accuracy": 0.4537037037037037
+      }
+    },
+    {
+      "stage_file": "results\\multi_day_simple_walkforward_h10.json",
+      "stage": "multi_day_simple_walkforward",
+      "target_horizon": 10,
+      "classification": [
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "PrevDayDirection",
+          "accuracy": 0.5509259259259259,
+          "f1": 0.6666666666666666,
+          "roc_auc": 0.5050931820812594,
+          "pr_auc": 0.7565237304021813,
+          "comment": ""
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "LogisticRegression_WalkForward",
+          "accuracy": 0.7870370370370371,
+          "f1": 0.8456375838926175,
+          "roc_auc": 0.8754485472855654,
+          "pr_auc": 0.9523747075575613,
+          "comment": "Top accuracy (classification)"
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "LinearSVM_WalkForward",
+          "accuracy": 0.75,
+          "f1": 0.8516483516483516,
+          "roc_auc": 0.6279661997916426,
+          "pr_auc": 0.8163288137759546,
+          "comment": "Top F1 (classification)"
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "LinearSVMBalanced_WalkForward",
+          "accuracy": 0.75,
+          "f1": 0.8383233532934131,
+          "roc_auc": 0.7698807732376433,
+          "pr_auc": 0.9052338371961719,
+          "comment": ""
+        }
+      ],
+      "classification_best": {
+        "horizon": 10,
+        "stage_type": "simple",
+        "model": "LinearSVM_WalkForward",
+        "accuracy": 0.75,
+        "f1": 0.8516483516483516,
+        "roc_auc": 0.6279661997916426,
+        "pr_auc": 0.8163288137759546,
+        "comment": "Top F1 (classification)"
+      },
+      "classification_worst": {
+        "horizon": 10,
+        "stage_type": "simple",
+        "model": "PrevDayDirection",
+        "accuracy": 0.5509259259259259,
+        "f1": 0.6666666666666666,
+        "roc_auc": 0.5050931820812594,
+        "pr_auc": 0.7565237304021813,
+        "comment": ""
+      },
+      "regression": [
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "Ridge_WalkForward",
+          "mse": 3.9898427818904404e-05,
+          "mae": 0.004910381228515233,
+          "r2": 0.6400226862479048,
+          "directional_accuracy": 0.8379629629629629
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "Ridge_z_WalkForward",
+          "mse": 3.4000818810612934,
+          "mae": 1.4227796523424427,
+          "r2": 0.5505958252802554,
+          "directional_accuracy": 0.8611111111111112
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "Lasso_WalkForward",
+          "mse": 4.9745753671576935e-05,
+          "mae": 0.005542620567898459,
+          "r2": 0.5511767316108892,
+          "directional_accuracy": 0.8148148148148148
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "ElasticNet_WalkForward",
+          "mse": 3.7625159559532816e-05,
+          "mae": 0.004713267235306003,
+          "r2": 0.66053289294479,
+          "directional_accuracy": 0.8518518518518519
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "GradientBoosting_WalkForward",
+          "mse": 7.451726683925384e-05,
+          "mae": 0.006919496993367647,
+          "r2": 0.32767963523031685,
+          "directional_accuracy": 0.7824074074074074
+        },
+        {
+          "horizon": 10,
+          "stage_type": "simple",
+          "model": "HistoricalMean_WalkForward",
+          "mse": 0.0001065498395217286,
+          "mae": 0.008260754816079555,
+          "r2": 0.03867076703269645,
+          "directional_accuracy": 0.7546296296296297
+        }
+      ],
+      "regression_best": {
+        "horizon": 10,
+        "stage_type": "simple",
+        "model": "ElasticNet_WalkForward",
+        "mse": 3.7625159559532816e-05,
+        "mae": 0.004713267235306003,
+        "r2": 0.66053289294479,
+        "directional_accuracy": 0.8518518518518519
+      },
+      "regression_worst": {
+        "horizon": 10,
+        "stage_type": "simple",
+        "model": "HistoricalMean_WalkForward",
+        "mse": 0.0001065498395217286,
+        "mae": 0.008260754816079555,
+        "r2": 0.03867076703269645,
+        "directional_accuracy": 0.7546296296296297
+      }
+    },
+    {
+      "stage_file": "results\\multi_day_simple_walkforward_h5.json",
+      "stage": "multi_day_simple_walkforward",
+      "target_horizon": 5,
+      "classification": [
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "PrevDayDirection",
+          "accuracy": 0.5787037037037037,
+          "f1": 0.6714801444043321,
+          "roc_auc": 0.5508865070620055,
+          "pr_auc": 0.7127512894606015,
+          "comment": ""
+        },
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "LogisticRegression_WalkForward",
+          "accuracy": 0.5879629629629629,
+          "f1": 0.642570281124498,
+          "roc_auc": 0.7102073524992487,
+          "pr_auc": 0.8203458669319781,
+          "comment": ""
+        },
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "LinearSVM_WalkForward",
+          "accuracy": 0.6712962962962963,
+          "f1": 0.7977207977207977,
+          "roc_auc": 0.6183511970349594,
+          "pr_auc": 0.786515950864486,
+          "comment": ""
+        },
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "LinearSVMBalanced_WalkForward",
+          "accuracy": 0.6851851851851852,
+          "f1": 0.7988165680473372,
+          "roc_auc": 0.6162476209556246,
+          "pr_auc": 0.7882320644060502,
+          "comment": "Top accuracy (classification), Top F1 (classification)"
+        }
+      ],
+      "classification_best": {
+        "horizon": 5,
+        "stage_type": "simple",
+        "model": "LinearSVMBalanced_WalkForward",
+        "accuracy": 0.6851851851851852,
+        "f1": 0.7988165680473372,
+        "roc_auc": 0.6162476209556246,
+        "pr_auc": 0.7882320644060502,
+        "comment": "Top accuracy (classification), Top F1 (classification)"
+      },
+      "classification_worst": {
+        "horizon": 5,
+        "stage_type": "simple",
+        "model": "LogisticRegression_WalkForward",
+        "accuracy": 0.5879629629629629,
+        "f1": 0.642570281124498,
+        "roc_auc": 0.7102073524992487,
+        "pr_auc": 0.8203458669319781,
+        "comment": ""
+      },
+      "regression": [
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "Ridge_WalkForward",
+          "mse": 2.840107070555031e-05,
+          "mae": 0.004023030317332233,
+          "r2": 0.5251160297047375,
+          "directional_accuracy": 0.7870370370370371
+        },
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "Ridge_z_WalkForward",
+          "mse": 2.0490653783119,
+          "mae": 1.0835353784666226,
+          "r2": 0.433382756806316,
+          "directional_accuracy": 0.7731481481481481
+        },
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "Lasso_WalkForward",
+          "mse": 4.6044675565236986e-05,
+          "mae": 0.005324314007379332,
+          "r2": 0.23010373200106737,
+          "directional_accuracy": 0.6898148148148148
+        },
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "ElasticNet_WalkForward",
+          "mse": 3.0024014237870044e-05,
+          "mae": 0.004202358669923244,
+          "r2": 0.49797938136554676,
+          "directional_accuracy": 0.7546296296296297
+        },
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "GradientBoosting_WalkForward",
+          "mse": 4.032665427643905e-05,
+          "mae": 0.005164861420816879,
+          "r2": 0.32571268562148625,
+          "directional_accuracy": 0.7546296296296297
+        },
+        {
+          "horizon": 5,
+          "stage_type": "simple",
+          "model": "HistoricalMean_WalkForward",
+          "mse": 5.89289776151749e-05,
+          "mae": 0.006067569896471063,
+          "r2": 0.014670005033788569,
+          "directional_accuracy": 0.6898148148148148
+        }
+      ],
+      "regression_best": {
+        "horizon": 5,
+        "stage_type": "simple",
+        "model": "Ridge_WalkForward",
+        "mse": 2.840107070555031e-05,
+        "mae": 0.004023030317332233,
+        "r2": 0.5251160297047375,
+        "directional_accuracy": 0.7870370370370371
+      },
+      "regression_worst": {
+        "horizon": 5,
+        "stage_type": "simple",
+        "model": "HistoricalMean_WalkForward",
+        "mse": 5.89289776151749e-05,
+        "mae": 0.006067569896471063,
+        "r2": 0.014670005033788569,
+        "directional_accuracy": 0.6898148148148148
+      }
+    },
+    {
+      "stage_file": "results\\single_day_complex.json",
+      "stage": "single_day_complex",
+      "target_horizon": 1,
+      "classification": [
+        {
+          "horizon": 1,
+          "stage_type": "complex",
+          "model": "PrevDayDirection",
+          "accuracy": 0.5046296296296297,
+          "f1": 0.5803921568627451,
+          "roc_auc": 0.4879677961603114,
+          "pr_auc": 0.5822306065908428,
+          "comment": "Top accuracy (classification), Top F1 (classification)"
+        },
+        {
+          "horizon": 1,
+          "stage_type": "complex",
+          "model": "LSTM",
+          "accuracy": 0.391025641025641,
+          "f1": 0.22764227642276422,
+          "roc_auc": 0.4339948231233822,
+          "pr_auc": 0.5834361892438094,
+          "comment": ""
+        },
+        {
+          "horizon": 1,
+          "stage_type": "complex",
+          "model": "GRU",
+          "accuracy": 0.391025641025641,
+          "f1": 0.0,
+          "roc_auc": 0.4816220880069025,
+          "pr_auc": 0.593025115373722,
+          "comment": ""
+        },
+        {
+          "horizon": 1,
+          "stage_type": "complex",
+          "model": "Transformer",
+          "accuracy": 0.391025641025641,
+          "f1": 0.0,
+          "roc_auc": 0.4217428817946505,
+          "pr_auc": 0.5535231256014091,
+          "comment": ""
+        }
+      ],
+      "classification_best": {
+        "horizon": 1,
+        "stage_type": "complex",
+        "model": "PrevDayDirection",
+        "accuracy": 0.5046296296296297,
+        "f1": 0.5803921568627451,
+        "roc_auc": 0.4879677961603114,
+        "pr_auc": 0.5822306065908428,
+        "comment": "Top accuracy (classification), Top F1 (classification)"
+      },
+      "classification_worst": {
+        "horizon": 1,
+        "stage_type": "complex",
+        "model": "LSTM",
+        "accuracy": 0.391025641025641,
+        "f1": 0.22764227642276422,
+        "roc_auc": 0.4339948231233822,
+        "pr_auc": 0.5834361892438094,
+        "comment": ""
+      },
+      "regression": [
+        {
+          "horizon": 1,
+          "stage_type": "complex",
+          "model": "LSTM",
+          "mse": 1.7909161486400025e-05,
+          "mae": 0.002844309318181273,
+          "r2": -0.005795908003776606,
+          "directional_accuracy": 0.6089743589743589
+        },
+        {
+          "horizon": 1,
+          "stage_type": "complex",
+          "model": "GRU",
+          "mse": 1.9358468455341206e-05,
+          "mae": 0.0030929692232412563,
+          "r2": -0.08719039539557083,
+          "directional_accuracy": 0.6089743589743589
+        },
+        {
+          "horizon": 1,
+          "stage_type": "complex",
+          "model": "Transformer",
+          "mse": 6.684178568478789e-05,
+          "mae": 0.007009558793894386,
+          "r2": -2.7538996215137157,
+          "directional_accuracy": 0.6089743589743589
+        }
+      ],
+      "regression_best": {
+        "horizon": 1,
+        "stage_type": "complex",
+        "model": "LSTM",
+        "mse": 1.7909161486400025e-05,
+        "mae": 0.002844309318181273,
+        "r2": -0.005795908003776606,
+        "directional_accuracy": 0.6089743589743589
+      },
+      "regression_worst": {
+        "horizon": 1,
+        "stage_type": "complex",
+        "model": "Transformer",
+        "mse": 6.684178568478789e-05,
+        "mae": 0.007009558793894386,
+        "r2": -2.7538996215137157,
+        "directional_accuracy": 0.6089743589743589
+      }
+    },
+    {
+      "stage_file": "results\\single_day_complex_walkforward.json",
+      "stage": "single_day_complex_walkforward",
+      "target_horizon": 1,
+      "regression": [
+        {
+          "horizon": 1,
+          "stage_type": "complex",
+          "model": "LSTM_WalkForward",
+          "mse": 9.746399642150057e-05,
+          "mae": 0.007802132062791427,
+          "r2": -4.527993962379246,
+          "directional_accuracy": 0.5509259259259259
+        },
+        {
+          "horizon": 1,
+          "stage_type": "complex",
+          "model": "GRU_WalkForward",
+          "mse": 7.859662333497769e-05,
+          "mae": 0.006791737606554082,
+          "r2": -3.457868292001473,
+          "directional_accuracy": 0.48148148148148145
+        },
+        {
+          "horizon": 1,
+          "stage_type": "complex",
+          "model": "Transformer_WalkForward",
+          "mse": 0.0021594860509365757,
+          "mae": 0.03563041607716894,
+          "r2": -121.48241699214942,
+          "directional_accuracy": 0.5509259259259259
+        }
+      ],
+      "regression_best": {
+        "horizon": 1,
+        "stage_type": "complex",
+        "model": "GRU_WalkForward",
+        "mse": 7.859662333497769e-05,
+        "mae": 0.006791737606554082,
+        "r2": -3.457868292001473,
+        "directional_accuracy": 0.48148148148148145
+      },
+      "regression_worst": {
+        "horizon": 1,
+        "stage_type": "complex",
+        "model": "Transformer_WalkForward",
+        "mse": 0.0021594860509365757,
+        "mae": 0.03563041607716894,
+        "r2": -121.48241699214942,
+        "directional_accuracy": 0.5509259259259259
+      }
+    },
+    {
+      "stage_file": "results\\single_day_prevday.json",
+      "stage": "single_day_prevday",
+      "target_horizon": 1,
+      "classification": [
+        {
+          "horizon": 1,
+          "stage_type": "baseline",
+          "model": "PrevDayDirection",
+          "accuracy": 0.5046296296296297,
+          "f1": 0.5803921568627451,
+          "roc_auc": 0.4879677961603114,
+          "pr_auc": 0.5822306065908428,
+          "comment": "Top accuracy (classification), Top F1 (classification)"
+        }
+      ],
+      "classification_best": {
+        "horizon": 1,
+        "stage_type": "baseline",
+        "model": "PrevDayDirection",
+        "accuracy": 0.5046296296296297,
+        "f1": 0.5803921568627451,
+        "roc_auc": 0.4879677961603114,
+        "pr_auc": 0.5822306065908428,
+        "comment": "Top accuracy (classification), Top F1 (classification)"
+      },
+      "classification_worst": {
+        "horizon": 1,
+        "stage_type": "baseline",
+        "model": "PrevDayDirection",
+        "accuracy": 0.5046296296296297,
+        "f1": 0.5803921568627451,
+        "roc_auc": 0.4879677961603114,
+        "pr_auc": 0.5822306065908428,
+        "comment": "Top accuracy (classification), Top F1 (classification)"
+      }
+    },
+    {
+      "stage_file": "results\\single_day_simple.json",
+      "stage": "single_day_simple",
+      "target_horizon": 1,
+      "classification": [
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "PrevDayDirection",
+          "accuracy": 0.5046296296296297,
+          "f1": 0.5803921568627451,
+          "roc_auc": 0.4879677961603114,
+          "pr_auc": 0.5822306065908428,
+          "comment": ""
+        },
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "LogisticRegression",
+          "accuracy": 0.41203703703703703,
+          "f1": 0.0,
+          "roc_auc": 0.476953021321773,
+          "pr_auc": 0.5728803251973049,
+          "comment": ""
+        },
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "LinearSVM",
+          "accuracy": 0.5879629629629629,
+          "f1": 0.7405247813411079,
+          "roc_auc": 0.5871007697071574,
+          "pr_auc": 0.6554001673761166,
+          "comment": "Top accuracy (classification), Top F1 (classification)"
+        }
+      ],
+      "classification_best": {
+        "horizon": 1,
+        "stage_type": "simple",
+        "model": "LinearSVM",
+        "accuracy": 0.5879629629629629,
+        "f1": 0.7405247813411079,
+        "roc_auc": 0.5871007697071574,
+        "pr_auc": 0.6554001673761166,
+        "comment": "Top accuracy (classification), Top F1 (classification)"
+      },
+      "classification_worst": {
+        "horizon": 1,
+        "stage_type": "simple",
+        "model": "PrevDayDirection",
+        "accuracy": 0.5046296296296297,
+        "f1": 0.5803921568627451,
+        "roc_auc": 0.4879677961603114,
+        "pr_auc": 0.5822306065908428,
+        "comment": ""
+      },
+      "regression": [
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "LinearRegression",
+          "mse": 3.567398073500361e-05,
+          "mae": 0.004999890151457211,
+          "r2": -1.0233681908987462,
+          "directional_accuracy": 0.4074074074074074
+        },
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "Ridge",
+          "mse": 3.2017425700834496e-05,
+          "mae": 0.004666852356680016,
+          "r2": -0.8159745389436412,
+          "directional_accuracy": 0.41203703703703703
+        },
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "Lasso",
+          "mse": 1.7654495024894354e-05,
+          "mae": 0.002895869296426479,
+          "r2": -0.0013332665367822294,
+          "directional_accuracy": 0.5879629629629629
+        },
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "ElasticNet",
+          "mse": 1.7654495024894354e-05,
+          "mae": 0.002895869296426479,
+          "r2": -0.0013332665367822294,
+          "directional_accuracy": 0.5879629629629629
+        },
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "GradientBoosting",
+          "mse": 0.00011834343067276499,
+          "mae": 0.010007511118230712,
+          "r2": -5.712240358142905,
+          "directional_accuracy": 0.41203703703703703
+        },
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "HistoricalMean",
+          "mse": 1.7654495024894354e-05,
+          "mae": 0.002895869296426479,
+          "r2": -0.0013332665367822294,
+          "directional_accuracy": 0.5879629629629629
+        }
+      ],
+      "regression_best": {
+        "horizon": 1,
+        "stage_type": "simple",
+        "model": "Lasso",
+        "mse": 1.7654495024894354e-05,
+        "mae": 0.002895869296426479,
+        "r2": -0.0013332665367822294,
+        "directional_accuracy": 0.5879629629629629
+      },
+      "regression_worst": {
+        "horizon": 1,
+        "stage_type": "simple",
+        "model": "GradientBoosting",
+        "mse": 0.00011834343067276499,
+        "mae": 0.010007511118230712,
+        "r2": -5.712240358142905,
+        "directional_accuracy": 0.41203703703703703
+      }
+    },
+    {
+      "stage_file": "results\\single_day_simple_walkforward.json",
+      "stage": "single_day_simple_walkforward",
+      "target_horizon": 1,
+      "classification": [
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "PrevDayDirection",
+          "accuracy": 0.5046296296296297,
+          "f1": 0.5803921568627451,
+          "roc_auc": 0.4879677961603114,
+          "pr_auc": 0.5822306065908428,
+          "comment": ""
+        },
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "LogisticRegression_WalkForward",
+          "accuracy": 0.5324074074074074,
+          "f1": 0.61003861003861,
+          "roc_auc": 0.5245510041581881,
+          "pr_auc": 0.6007780363274993,
+          "comment": ""
+        },
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "LinearSVM_WalkForward",
+          "accuracy": 0.5648148148148148,
+          "f1": 0.6690140845070423,
+          "roc_auc": 0.5413607006989295,
+          "pr_auc": 0.6265436914088869,
+          "comment": "Top accuracy (classification), Top F1 (classification)"
+        }
+      ],
+      "classification_best": {
+        "horizon": 1,
+        "stage_type": "simple",
+        "model": "LinearSVM_WalkForward",
+        "accuracy": 0.5648148148148148,
+        "f1": 0.6690140845070423,
+        "roc_auc": 0.5413607006989295,
+        "pr_auc": 0.6265436914088869,
+        "comment": "Top accuracy (classification), Top F1 (classification)"
+      },
+      "classification_worst": {
+        "horizon": 1,
+        "stage_type": "simple",
+        "model": "PrevDayDirection",
+        "accuracy": 0.5046296296296297,
+        "f1": 0.5803921568627451,
+        "roc_auc": 0.4879677961603114,
+        "pr_auc": 0.5822306065908428,
+        "comment": ""
+      },
+      "regression": [
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "LinearRegression_WalkForward",
+          "mse": 3.402289576180248e-05,
+          "mae": 0.003936026015316727,
+          "r2": -0.9297214280083888,
+          "directional_accuracy": 0.4861111111111111
+        },
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "Ridge_WalkForward",
+          "mse": 2.2371595967625056e-05,
+          "mae": 0.003362145163251413,
+          "r2": -0.26887929880266603,
+          "directional_accuracy": 0.5
+        },
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "Lasso_WalkForward",
+          "mse": 1.7657418656175503e-05,
+          "mae": 0.002899623343956519,
+          "r2": -0.001499089986095159,
+          "directional_accuracy": 0.5879629629629629
+        },
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "ElasticNet_WalkForward",
+          "mse": 1.7657418656175503e-05,
+          "mae": 0.002899623343956519,
+          "r2": -0.001499089986095159,
+          "directional_accuracy": 0.5879629629629629
+        },
+        {
+          "horizon": 1,
+          "stage_type": "simple",
+          "model": "GradientBoosting_WalkForward",
+          "mse": 4.1450597105286085e-05,
+          "mae": 0.005093590933098763,
+          "r2": -1.3510081563255918,
+          "directional_accuracy": 0.47685185185185186
+        }
+      ],
+      "regression_best": {
+        "horizon": 1,
+        "stage_type": "simple",
+        "model": "Lasso_WalkForward",
+        "mse": 1.7657418656175503e-05,
+        "mae": 0.002899623343956519,
+        "r2": -0.001499089986095159,
+        "directional_accuracy": 0.5879629629629629
+      },
+      "regression_worst": {
+        "horizon": 1,
+        "stage_type": "simple",
+        "model": "GradientBoosting_WalkForward",
+        "mse": 4.1450597105286085e-05,
+        "mae": 0.005093590933098763,
+        "r2": -1.3510081563255918,
+        "directional_accuracy": 0.47685185185185186
+      }
+    }
+  ],
+  "prediction_diagnostics": {
+    "prediction_file": "results\\next_day_return_predictions_lightgbm.csv",
+    "classification_metrics": {
+      "accuracy": 0.562111801242236,
+      "f1": 0.716297786720322
+    },
+    "regression_metrics": {
+      "mse": 0.23191613046992757,
+      "mae": 0.33470328296414315,
+      "r2": 0.0030686219417817018,
+      "directional_accuracy": 0.562111801242236
+    }
+  }
+}

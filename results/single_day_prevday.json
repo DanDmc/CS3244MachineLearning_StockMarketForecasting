@@ -1,0 +1,48 @@
+{
+  "stage": "single_day_prevday",
+  "target_horizon": 1,
+  "features_path": "data\\processed\\features.csv",
+  "train_end": "2015-12-31",
+  "val_end": "2016-12-31",
+  "test_end": null,
+  "classification": [
+    {
+      "model": "PrevDayDirection",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.43253968253968256,
+          "f1": 0.4684014869888476,
+          "roc_auc": 0.42991452991452994,
+          "pr_auc": 0.5051172707889126,
+          "confusion_matrix": [
+            [
+              46,
+              71
+            ],
+            [
+              72,
+              63
+            ]
+          ]
+        },
+        "test": {
+          "accuracy": 0.5046296296296297,
+          "f1": 0.5803921568627451,
+          "roc_auc": 0.4879677961603114,
+          "pr_auc": 0.5822306065908428,
+          "confusion_matrix": [
+            [
+              35,
+              54
+            ],
+            [
+              53,
+              74
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "regression": []
+}

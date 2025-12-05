@@ -1,0 +1,231 @@
+{
+  "stage": "multi_day_simple",
+  "target_horizon": 5,
+  "features_path": "data\\processed\\features.csv",
+  "train_end": "2015-12-31",
+  "val_end": "2016-12-31",
+  "test_end": null,
+  "classification": [
+    {
+      "model": "LogisticRegression",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.7579365079365079,
+          "f1": 0.7859649122807018,
+          "roc_auc": 0.8681397941118616,
+          "pr_auc": 0.9094331249463663,
+          "confusion_matrix": [
+            [
+              79,
+              22
+            ],
+            [
+              39,
+              112
+            ]
+          ]
+        },
+        "test": {
+          "accuracy": 0.7222222222222222,
+          "f1": 0.765625,
+          "roc_auc": 0.8455374136031254,
+          "pr_auc": 0.9233232389311878,
+          "confusion_matrix": [
+            [
+              58,
+              9
+            ],
+            [
+              51,
+              98
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "model": "LinearSVM",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.746031746031746,
+          "f1": 0.7664233576642335,
+          "roc_auc": 0.8590912071339584,
+          "pr_auc": 0.9046769235355361,
+          "confusion_matrix": [
+            [
+              83,
+              18
+            ],
+            [
+              46,
+              105
+            ]
+          ]
+        },
+        "test": {
+          "accuracy": 0.5648148148148148,
+          "f1": 0.5480769230769231,
+          "roc_auc": 0.8391265150756285,
+          "pr_auc": 0.9169720404944335,
+          "confusion_matrix": [
+            [
+              65,
+              2
+            ],
+            [
+              92,
+              57
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "model": "LinearSVMBalanced",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.746031746031746,
+          "f1": 0.7611940298507462,
+          "roc_auc": 0.8585666513671235,
+          "pr_auc": 0.9033606183350382,
+          "confusion_matrix": [
+            [
+              86,
+              15
+            ],
+            [
+              49,
+              102
+            ]
+          ]
+        },
+        "test": {
+          "accuracy": 0.5462962962962963,
+          "f1": 0.5196078431372549,
+          "roc_auc": 0.8383251527596914,
+          "pr_auc": 0.9167604268749561,
+          "confusion_matrix": [
+            [
+              65,
+              2
+            ],
+            [
+              96,
+              53
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "regression": [
+    {
+      "model": "Ridge",
+      "metrics": {
+        "validation": {
+          "mse": 0.00010598020758216813,
+          "mae": 0.0075957859071254415,
+          "r2": 0.6530834818540738,
+          "directional_accuracy": 0.7698412698412699
+        },
+        "test": {
+          "mse": 3.95619281274264e-05,
+          "mae": 0.005139699126166041,
+          "r2": 0.33849939333390944,
+          "directional_accuracy": 0.6851851851851852
+        }
+      },
+      "target": "return_next_5d"
+    },
+    {
+      "model": "Ridge_z",
+      "metrics": {
+        "validation": {
+          "mse": 2.3119413393149224,
+          "mae": 1.1422251932748373,
+          "r2": 0.4966581753048196,
+          "directional_accuracy": 0.7619047619047619
+        },
+        "test": {
+          "mse": 2.85717364704002,
+          "mae": 1.309294875416842,
+          "r2": 0.20992083886305002,
+          "directional_accuracy": 0.7592592592592593
+        }
+      },
+      "target": "zreturn_next_5d"
+    },
+    {
+      "model": "Lasso",
+      "metrics": {
+        "validation": {
+          "mse": 0.00020001915086824903,
+          "mae": 0.010258004867831698,
+          "r2": 0.34525560041087366,
+          "directional_accuracy": 0.7579365079365079
+        },
+        "test": {
+          "mse": 4.054571115016898e-05,
+          "mae": 0.004994194016027163,
+          "r2": 0.3220499153338504,
+          "directional_accuracy": 0.7407407407407407
+        }
+      },
+      "target": "return_next_5d"
+    },
+    {
+      "model": "ElasticNet",
+      "metrics": {
+        "validation": {
+          "mse": 0.00012851400982580085,
+          "mae": 0.008351065048450465,
+          "r2": 0.5793211408161116,
+          "directional_accuracy": 0.7936507936507936
+        },
+        "test": {
+          "mse": 2.7820984114510895e-05,
+          "mae": 0.0040584648284086415,
+          "r2": 0.5348154465444699,
+          "directional_accuracy": 0.7546296296296297
+        }
+      },
+      "target": "return_next_5d"
+    },
+    {
+      "model": "GradientBoosting",
+      "metrics": {
+        "validation": {
+          "mse": 0.00012868384647973447,
+          "mae": 0.008752471824482869,
+          "r2": 0.5787651960601955,
+          "directional_accuracy": 0.7619047619047619
+        },
+        "test": {
+          "mse": 0.00014897181752046674,
+          "mae": 0.01113535533783707,
+          "r2": -1.490903561336344,
+          "directional_accuracy": 0.4537037037037037
+        }
+      },
+      "target": "return_next_5d"
+    },
+    {
+      "model": "HistoricalMean",
+      "metrics": {
+        "validation": {
+          "mse": 0.0003055593906237211,
+          "mae": 0.012705230316542096,
+          "r2": -0.00022072328727995583,
+          "directional_accuracy": 0.5992063492063492
+        },
+        "test": {
+          "mse": 6.0605706677358686e-05,
+          "mae": 0.006093383091033445,
+          "r2": -0.013365971581828395,
+          "directional_accuracy": 0.6898148148148148
+        }
+      },
+      "target": "return_next_5d"
+    }
+  ]
+}
